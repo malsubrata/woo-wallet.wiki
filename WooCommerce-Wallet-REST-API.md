@@ -1,3 +1,7 @@
+  # API Authentication
+We are using WP REST API Authentication
+>For WooWallet REST API Authentication Please see https://v2.wp-api.org/guide/authentication/
+
   # Get all user wallet transactions by user id
 
 * **https://example.com/wp-json/wp/v2/wallet/{id}**
