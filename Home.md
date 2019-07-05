@@ -1,1 +1,1 @@
-# Welcome to the WooCommerce Wallet wiki!
+# Welcome to the TeraWallet wiki!
