@@ -73,7 +73,7 @@ We are using WP REST API Authentication
 
 # Get user wallet balance by user id
 
-* **https://example.com/wp-json/wp/v2/current_balance/{id}**
+* **https://example.com/wp-json/wp/v2/balance/{id}**
 
 * **Method:**
   `GET`
