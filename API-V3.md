@@ -4,18 +4,15 @@ We are using WC REST API Authentication
 
   # Get all user wallet transactions by user id
 
-* **https://example.com/wp-json/wp/v2/wallet/{id}**
+* **https://example.com/wp-json/wc/v3/wallet/**
 
 * **Method:**
   `GET`
   
-*  **URL Params**
-
-   Replace `{id}` with respective user id
-
-   **Required:**
- 
-   `id=[integer]`
+* **Data Params**
+   `email=[email]*` user email
+   `per_page=[integer]` transaction per page
+   `page=[integer]` current page
 
 * **Success Response:**
 
@@ -73,18 +70,13 @@ We are using WC REST API Authentication
 
 # Get user wallet balance by user id
 
-* **https://example.com/wp-json/wp/v2/balance/{id}**
+* **https://example.com/wp-json/wc/v3/balance/**
 
 * **Method:**
   `GET`
   
-*  **URL Params**
-
-   Replace `{id}` with respective user id
-
-   **Required:**
- 
-   `id=[integer]`
+* **Data Params**
+   `email=[email]*` user email
 
 * **Success Response:**
 
@@ -115,22 +107,16 @@ We are using WC REST API Authentication
 
 # Insert new transaction 
 
-* **https://example.com/wp-json/wp/v2/wallet/{id}**
+* **https://example.com/wp-json/wc/v3/wallet/**
 
 * **Method:**
   `POST`
   
-*  **URL Params**
-
-   Replace `{id}` with respective user id
-
-   **Required:**
- 
-   `id=[integer]`
 * **Data Params**
-   `type=[string]` tarnsaction type `debit` or `credit`
-   `amount=[decimal]` transaction amount
-   `details=[string]` optional transaction description
+   `email=[email]*` user email
+   `type=[string]*` tarnsaction type `debit` or `credit`
+   `amount=[decimal]*` transaction amount
+   `note=[string]` optional transaction description
 * **Success Response:**
 
   * **Code:** 200 <br />
