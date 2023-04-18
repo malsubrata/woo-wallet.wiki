@@ -70,7 +70,7 @@ We are using WC REST API Authentication
 
 # Get user wallet balance by user id
 
-* **https://example.com/wp-json/wc/v3/balance/**
+* **https://example.com/wp-json/wc/v3/wallet/balance/**
 
 * **Method:**
   `GET`
