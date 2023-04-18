@@ -68,7 +68,7 @@ We are using WC REST API Authentication
     `[data] => `
 `)`
 
-# Get user wallet balance by user id
+# Get user wallet balance by user email
 
 * **https://example.com/wp-json/wc/v3/wallet/balance/**
 
